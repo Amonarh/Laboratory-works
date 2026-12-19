@@ -1,0 +1,26 @@
+# Compiled files
+*.exe
+*.dll
+*.obj
+*.o
+*.pdb
+*.class
+*.pyc
+# Build directories
+bin/
+obj/
+Debug/
+Release/
+build/
+# IDE files
+.vs/
+.idea/
+__pycache__/
+*.user
+*.suo
+# Temporary files
+*.tmp
+*.log
+~$*
+Thumbs.db
+.DS_Store
